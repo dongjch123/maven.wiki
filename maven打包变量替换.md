@@ -1,4 +1,3 @@
-Welcome to the maven wiki!
 # maven
 第一种方式： 在pom.xml中定义变量进行替换
 <!-- 本地环境配置 -->
